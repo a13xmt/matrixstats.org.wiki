@@ -3,7 +3,9 @@ Redis keys used by the bot for storing various data:
 |key name | description |
 | --- | --- |
 |example.com__access_token| access token value |
+|example.com__next_batch| value of `next_batch` response for the next `/sync`|
 |example.com__sync_stats | last N sync stats (delta, start_at, finish_at)|
+|example.com__room_join_log | last N joined rooms (joined_at, room_id, invited_by)|
 |example.com__was_joined_rooms | list of joined rooms |
 |example.com__joined_rooms | list of currently joined rooms |
 |example.com__banned_rooms | list of rooms that seems kicked/banned |
